@@ -33,9 +33,9 @@
              },
     "android":  {
                     "music":  {
-                                  "version":  "1.6.4",
-                                  "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/android-music-v1.6.4/Aura-Music-1.6.4.apk",
-                                  "notes":  "Меньше нагрузки и нагрева: лишние анимации и обновления больше не работают впустую. Вернулись «Сейчас ищут» и «Чарт России» в пустом поиске. Исправлены мелкие ошибки."
+                                  "version":  "1.6.5",
+                                  "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/android-music-v1.6.5/Aura-Music-1.6.5.apk",
+                                  "notes":  "Звонки и голосовые: музыка встаёт на паузу на время голосового или видеосообщения и сама продолжает после него. Во время видеозвонка можно включить музыку — звук звонка больше не пропадает."
                               },
                     "cinema":  {
                                    "version":  "1.1.1",
