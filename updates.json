@@ -1,9 +1,9 @@
 {
     "apps":  {
                  "music":  {
-                               "version":  "1.6.4",
-                               "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/music-v1.6.4/Aura-Music-Setup-1.6.4.exe",
-                               "notes":  "Меньше нагрузки и нагрева: лишние анимации и обновления больше не работают впустую. Вернулись «Сейчас ищут» и «Чарт России» в пустом поиске. Исправлены мелкие ошибки."
+                               "version":  "1.6.5",
+                               "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/music-v1.6.5/Aura-Music-Setup-1.6.5.exe",
+                               "notes":  "Переключатель «Показывать мои итоги друзьям» перенесён в настройки, переключатели снова синие. Исправлены наезжающие заголовки в итогах друзей и время «заходил … назад»."
                            },
                  "video":  {
                                "version":  "1.1.3",
