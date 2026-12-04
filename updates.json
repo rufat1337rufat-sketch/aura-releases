@@ -31,9 +31,9 @@
       "notes": "Новое приложение: снимки области, окна или экрана, запись видео со звуком, редактор. Ctrl+V в папке — и файл там."
     },
     "krug": {
-      "version": "1.0.0",
-      "url": "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/krug-v1.0.0/Aura-Krug-Setup-1.0.0.exe",
-      "notes": "Новое приложение: круговое меню у курсора — Ctrl+Space или удержание правой кнопки мыши. Круг, плитки, список или полоса."
+      "version": "1.0.1",
+      "url": "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/krug-v1.0.1/Aura-Krug-Setup-1.0.1.exe",
+      "notes": "Удержание правой кнопки мыши срабатывает надёжнее: помощник больше не «застревает» после открытого круга и сам восстанавливает слежение за мышью, если Windows его отключила."
     }
   },
   "android": {
