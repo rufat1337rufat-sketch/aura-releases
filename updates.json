@@ -31,9 +31,9 @@
                               "notes":  "Новое приложение: снимки области, окна или экрана, запись видео со звуком, редактор. Ctrl+V в папке — и файл там."
                           },
                  "krug":  {
-                              "version":  "1.0.2",
-                              "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/krug-v1.0.2/Aura-Krug-Setup-1.0.2.exe",
-                              "notes":  "Круг всегда показывает ваше сохранённое меню (раньше иногда открывался со стандартными кнопками). Настройки теперь хранятся с запасной копией."
+                              "version":  "1.0.3",
+                              "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/krug-v1.0.3/Aura-Krug-Setup-1.0.3.exe",
+                              "notes":  "Правая кнопка мыши больше не подтормаживает: контекстное меню появляется сразу."
                           }
              },
     "android":  {
