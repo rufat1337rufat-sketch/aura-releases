@@ -1,9 +1,9 @@
 {
     "apps":  {
                  "music":  {
-                               "version":  "1.7.3",
-                               "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/music-v1.7.3/Aura-Music-Setup-1.7.3.exe",
-                               "notes":  "Приложение стало легче: меньше нагружает компьютер, особенно на паузе. Исправлены подписи времени у друзей («вчера», «только что»), окончания слов после чисел, время в плеере сразу после запуска и подсказка в поиске Онлайна."
+                               "version":  "1.7.4",
+                               "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/music-v1.7.4/Aura-Music-Setup-1.7.4.exe",
+                               "notes":  "Небольшое обновление вслед за телефонной версией: в окошке сведений о скачанном отдельно показано число песен, недоступных в YouTube."
                            },
                  "video":  {
                                "version":  "1.1.3",
