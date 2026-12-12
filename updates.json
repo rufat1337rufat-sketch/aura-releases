@@ -43,9 +43,9 @@
              },
     "android":  {
                     "music":  {
-                                  "version":  "1.7.3",
-                                  "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/android-music-v1.7.3/Aura-Music-1.7.3.apk",
-                                  "notes":  "Приложение стало заметно легче: меньше греет телефон и тратит батарею, особенно на паузе и в фоне. Исправлены подписи времени у друзей («вчера», «только что»), окончания слов после чисел, время в плеере сразу после запуска и подсказка в поиске Онлайна."
+                                  "version":  "1.7.4",
+                                  "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/android-music-v1.7.4/Aura-Music-1.7.4.apk",
+                                  "notes":  "В «Скачанном» убрана пустая полоса под значками: песни начинаются сразу, как в остальных разделах. Число песен, недоступных в YouTube, теперь показано в окошке сведений."
                               },
                     "cinema":  {
                                    "version":  "1.1.1",
