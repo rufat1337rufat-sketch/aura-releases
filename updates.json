@@ -36,9 +36,9 @@
                               "notes":  "Правая кнопка мыши больше не подтормаживает: контекстное меню появляется сразу."
                           },
                  "bar":  {
-                             "version":  "1.4.2",
-                             "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/bar-v1.4.2/Aura-Bar-Setup-1.4.2.exe",
-                             "notes":  "Настоящий заряд наушников HyperX в процентах. Название песни видно всегда, пока играет музыка."
+                             "version":  "1.4.3",
+                             "url":  "https://github.com/rufat1337rufat-sketch/aura-releases/releases/download/bar-v1.4.3/Aura-Bar-Setup-1.4.3.exe",
+                             "notes":  "Новый ползунок громкости микрофона в Центре управления."
                          },
                  "ostrov":  {
                                 "version":  "1.0.0",
